@@ -12,9 +12,10 @@ Tue, March 17, 2026<br>
 
 Wed, March 18, 2026<br>
 -->Autonomous, Visual Supply Chain Commerce with ADK, A2A, Gemini 3 and AlloyDB [Day-3](https://codelabs.developers.google.com/visual-commerce-gemini-3-alloydb)<br>
-Thu, March 19, 2026<br>
 
+Thu, March 19, 2026<br>
 -->Build a Supply Chain Orchestrator with ADK, Alloy DB, and Vertex AI Memory Bank [Day-4](https://codelabs.developers.google.com/scm-alloydb-adk-memorybank)<br>
+
 Fri, March 20, 2026<br>
 -->Build a secure multiagent system with Model Armor, MCP Toolbox for Databases [Day-5](https://codelabs.developers.google.com/secure-agent-modelarmor)<br>
   
